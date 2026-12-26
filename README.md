@@ -6,3 +6,12 @@ cd offline-first-rural-health-assistant
 
 # 2. Follow local setup instructions for your target environment
 # (Add Python/JS/DB setup commands here once source files are committed.)
+
+# Create virtual environment
+python3 -m venv venv
+
+# Activate environment
+source venv/bin/activate  # On Windows use: venv\Scripts\activate
+
+# Install requirements
+pip install -r requirements.txt
